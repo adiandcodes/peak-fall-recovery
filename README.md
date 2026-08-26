@@ -109,7 +109,6 @@ Data: [Indeed Hiring Lab Job Postings Tracker](https://github.com/hiring-lab/job
 
 ## About
 
-Built by **Aditya Sharma**, a technical recruiter turned talent-market analyst. Four years of US staffing experience, now combined with Python, SQL and Power BI, aimed at one question the industry keeps arguing about: *what actually happened to data jobs?*
-
-- LinkedIn: *[add your link]*
-- Email: *[add your email]*
+Built by **Aditya Sharma**
+- LinkedIn: *[linkedin.com/in/aditya-sharma-592764178]*
+- Email: *[adiandmusic1998@gmail.com]*
