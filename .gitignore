@@ -1,0 +1,21 @@
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Power BI temp/backup files
+*.pbix.tmp
+~$*.pbix
+
+# OS clutter
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Local scratch, anything here stays off GitHub
+scratch/
